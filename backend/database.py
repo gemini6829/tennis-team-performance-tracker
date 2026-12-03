@@ -7,7 +7,7 @@ conn = sqlite3.connect(DB_PATH)
 conn.execute("PRAGMA foreign_keys = ON")
 cursor = conn.cursor()
 
-cursor.execute("""CREATE TABLE IF NOT EXISTS players ("
+cursor.execute("""CREATE TABLE IF NOT EXISTS players (
     player_id INTEGER PRIMARY KEY, 
     name TEXT NOT NULL)
 """)
